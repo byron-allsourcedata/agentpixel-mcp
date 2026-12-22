@@ -1,5 +1,7 @@
 # AgentPixel agent plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-byron-allsourcedata-agentpixel-mcp-d99cf557/badge.svg)](https://www.tensorblock.co/mcp/servers/github-byron-allsourcedata-agentpixel-mcp-d99cf557)
+
 <!-- mcp-name: io.agentpixel/agentpixel -->
 
 **Most people who visit your website never fill out a form. AgentPixel helps you meet the ones who click Accept.**
